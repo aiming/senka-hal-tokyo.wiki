@@ -1,1 +1,1 @@
-Welcome to the senka-hal-tokyo wiki!
+[Protocol](https://github.com/aiming/senka-hal-tokyo/wiki/Protocol)
